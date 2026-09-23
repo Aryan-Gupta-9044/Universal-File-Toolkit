@@ -51,10 +51,6 @@ whole extension point.
 
 ## Design concept
 
-The UI is a **workbench**: drop a file on the surface and the tool
-"stations" that can accept it light up, like routing a part to the right
-machine on a shop floor. Pick a lit tool, it opens with your file already
-loaded. See `ROADMAP.md` for the design tokens if you want to re-skin it.
 
 ## Honest limitations (read before you demo this)
 
