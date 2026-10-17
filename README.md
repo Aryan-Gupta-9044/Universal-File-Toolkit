@@ -52,7 +52,7 @@ whole extension point.
 ## Design concept
 
 
-## Honest limitations (read before you demo this)
+## Honest limitations
 
 - **PDF → Word** extracts text per page into a plain `.docx`. It does not
   preserve layout, images, or complex formatting — good for grabbing text
