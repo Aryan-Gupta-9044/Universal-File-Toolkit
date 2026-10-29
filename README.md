@@ -49,8 +49,6 @@ adding a new tool means adding one function to a module (or a new module)
 and one entry in the `STATIONS` config at the top of `js/app.js`. That's the
 whole extension point.
 
-## Design concept
-
 
 ## Honest limitations
 
