@@ -24,7 +24,7 @@ serve the folder with any static server.
 > block Web Workers (needed by pdf.js and ffmpeg.wasm) on `file://`. Serving
 > it over `http://localhost` avoids that entirely.
 
-## Project layout
+# Project layout
 
 ```
 universal-file-toolkit/
